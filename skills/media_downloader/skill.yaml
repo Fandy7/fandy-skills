@@ -1,0 +1,5 @@
+name: media_downloader
+title: Media Downloader
+description: Download video, audio, subtitles, or photos from a link the user sends, using yt-dlp and ffmpeg, then verify and deliver the file.
+category: Media
+include_in_prompt: true
