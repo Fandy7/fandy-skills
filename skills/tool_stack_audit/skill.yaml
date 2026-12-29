@@ -1,0 +1,25 @@
+name: tool_stack_audit
+title: Audit a Tool Stack Before Installing
+description: Decide what from an external list of skills, libraries or tools is worth installing, keeping or removing by inventorying what is already installed and where it overlaps first.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:205e1e55-088d-4958-a266-4b8411606c3a
+  - message:assistant-msg-01a27a5b-e853-7121-8ca6-d943a3cafa1b
+  - message:93a8e414-6260-4ef9-b95c-bd361f4e96f6
+  - message:assistant-msg-01a27a5c-c22c-7dea-aeb7-d436cdc60ab9
+  - message:eaaac6ae-000b-463c-a472-1d5a259e50fd
+  - message:cc45ead1-59db-49c9-b762-c8d1ff4792e2
+  - message:assistant-msg-01a27a5e-8fb2-7279-9eac-72747066b743
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In work on an external list of skills, libraries or tools within 30 days, the installed inventory is checked before any claim about what is present, needed or overlapping, no recommendation rests on memory of the stack, overlap is grouped by function with a named keeper, and nothing is removed before a usage check and a survivor verification. A window with no such list is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 15 Dec 2026 the user brought a list of 14 animation repositories and asked what was needed. The first answer judged need and overlap from memory and missed that most of the list was already installed in the local animation workspace since November. Only when the user said to take what was needed did a real inventory happen, forcing a correction in the same conversation. The user then asked about overlap and directed keeping the best of each overlapping group and deleting the rest, which worked once usage was checked before removal and the survivors were verified. Skill search found no existing skill covering inventory before install or overlap pruning, so this adds that missing first step and the pruning method that followed.
+  review_after: 2027-01-15T03:08:00+07:00
+  reviewed_at: 2026-12-16T03:08:00+07:00
+  run_id: sirun_1797365303483

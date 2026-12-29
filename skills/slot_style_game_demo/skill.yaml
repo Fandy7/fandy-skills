@@ -1,0 +1,29 @@
+name: slot_style_game_demo
+title: Slot-Style Game Demo
+description: Build and iterate a playable slot-style web game demo from a reference, preserving the version the user liked and verifying visuals, scatter and multiplier mechanics, sound and the published page.
+category: Creation
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:19b1b56d-b27f-4541-8c04-ead10b44ab14
+  - message:e004b57d-7b02-4813-9543-c77dc4bc5e54
+  - message:2fb8f54e-67cd-4458-8954-579c3548d293
+  - message:4123e4ee-f1fd-4145-94e9-faa54b97eac2
+  - message:9908be23-4d47-46d3-92b6-319af81c9f1e
+  - message:a5695b3a-cb47-4a2e-a451-0b06f2dd2681
+  - message:666f8694-9eaa-4838-8472-c9dc22a60adf
+  - message:a7b97c0c-2936-4f16-a486-e416dce5879c
+  - message:f5d09625-35a5-43bf-9e71-b908ac4efc6a
+  - message:ba8b289e-dee6-4169-bcd4-eab8671e88ea
+  - message:9b03042a-faa4-4b22-ad4a-88e10f522fa8
+  - message:c531a7da-9827-46f3-9d83-5d6e8dad950d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In slot-style game demo work within 30 days, every edit starts from the version the user last liked and changes only what was asked, no standing directive from earlier in the session is dropped or contradicted in a later edit, visual checks catch symbol overflow, unwanted blur and blank tiles before delivery, forced tests prove the scatter trigger and multiplier sequence work, and the user makes no correction that a delivered edit changed too much, forgot an earlier rule or broke a feature that already worked. An ambiguous absence statement is clarified as fix versus remove before any edit starts. A window with no slot-style game demo work is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 13 Dec 2026 three slot-style demos were iterated in one day and the same mechanisms kept failing. The user supplied a reference screenshot and then corrected colours that were far off, an edit that changed too much and got worse, symbols overflowing their tiles, a forgotten rule that a character animation must fire on every multiplier, three scatters that did not start free spins, and blur on winning tiles and feature art. Each fix was applied after the correction, but nothing carried the standing directives and the liked version from one edit to the next. Skill search found only generic game feel and game UI skills, which cover juice and HUD layout and not reference fidelity, directive tracking or scatter and multiplier verification, so this adds that missing method without touching those skills. On 14 Dec 2026 a short no-scatter statement was first read as a bug to fix, the clarification choices omitted removing the feature entirely, and the confirmed temporary removal was second-guessed by preserving natural scatter until the user repeated that none was needed, so absence statements are clarified before editing and confirmed removals are done fully from a recoverable snapshot.
+  review_after: 2027-01-14T03:08:00+07:00
+  reviewed_at: 2026-12-15T03:08:00+07:00

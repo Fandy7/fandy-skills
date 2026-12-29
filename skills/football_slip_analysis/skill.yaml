@@ -1,0 +1,23 @@
+name: football_slip_analysis
+title: Football Slip Analysis
+description: Analyse a football betting slip leg by leg from team play, potential and squad completeness rather than from the odds.
+category: Personal planning
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:7a7c0807-6d0e-4588-b77d-7c82e064cef3
+  - message:assistant-msg-01a282c2-f890-7fc6-8ab3-44b2c1990ae2
+  - message:2cfa6858-842b-49cc-b78e-5eed0f7874c3
+  - message:assistant-msg-01a282c3-7a22-7f69-8a69-6f90d8fbc1dd
+  - message:59a65918-b2be-48d4-9326-4c0ef5aa85e0
+  - message:assistant-msg-01a296f2-6e6d-70d2-91de-f5233344f99d
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In football slip analysis within 30 days, every leg is judged on current play, potential and squad completeness for both teams, odds are used only for arithmetic and never as evidence a leg is safe, verdicts stay within two short sentences per leg unless depth is asked for, and the user makes no correction that the read followed the odds or ignored team news. A window with no football slip is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 17 Dec 2026 the user shared a six-leg all-1x2 slip and the first answer ranked the legs from their odds, calling the shortest price the safest leg and the longest price the hardest, without checking form or team news. The user corrected the method directly, asking for play, potential and squad completeness instead of odds, and the reworked answer then found material facts the odds read had missed, including long absentee lists, a manager ban, patched-up defences and strong home records against the picks. It also ran long, against the short per-market verdicts the user had asked for earlier. Skill search found no football or betting slip skill and connector search found no football data connector, so this adds the missing method with odds demoted to arithmetic. On 21 Dec 2026 a four leg slip sent with no comment was judged on play and squad completeness as required, but each leg still ran to a dense paragraph of form, absentees and records, so the short verdict rule now carries a concrete cap of two short sentences per leg with the remaining research left out of the reply.
+  review_after: 2027-01-21T03:08:00+07:00
+  reviewed_at: 2026-12-22T03:08:00+07:00

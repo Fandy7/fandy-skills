@@ -1,0 +1,25 @@
+name: app_icon_identification
+title: Identify App and Product Icons
+description: Identify which app or product each icon in an image belongs to by matching exact icon shapes against the app's own current menu before naming them.
+category: Learning and customization
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:c4892c6f-149d-4cbc-8665-13985615398c
+  - message:assistant-msg-01a27dab-60a7-77e3-8766-7712345a3cc9
+  - message:assistant-msg-01a27db8-5878-7380-b77a-b83ec2e26d5a
+  - message:c2a00f10-b14b-4514-bd31-dce085d403c4
+  - message:assistant-msg-01a27db9-5bba-7eb5-a361-a69f14ad7d23
+  - message:c28e7a29-7aba-419e-8a48-1f2d7cd9cdb3
+  - message:6f65dda1-071f-4f92-a6b2-e7a8189aa397
+  - message:assistant-msg-01a27dc8-454a-75a0-9988-1df0a37f8574
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In app or product icon identification work within 30 days, every icon is enlarged and described by shape before it is named, candidates are matched against the app's own current menu in the user's language, semantic guesses are labelled as unconfirmed, near twins are separated by a named deciding feature, and the user makes no correction that a confidently named icon is a different product in their app. A window with no icon identification work is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 16 Dec 2026 the user shared a campaign image with eight product ornaments and asked what they were. The first answer mapped them from a campaign product list, then later answers defended a semantic reading of one icon as a discovery product and then as a trading desk product, and the user corrected both from their own app, where the first product uses a rocket icon and the ornament is a payments product distinguished by a small tail. The user also corrected a product name to the localised spelling their app shows. The mechanism is naming icons by meaning and campaign lists instead of matching exact shapes against the app's own current menu, and presenting guesses as settled. Skill search found no icon identification skill, only image search which explicitly does not identify a supplied image, and connector search found no doc for the app involved.
+  review_after: 2027-01-16T03:35:00+07:00
+  reviewed_at: 2026-12-17T03:35:00+07:00

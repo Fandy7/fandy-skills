@@ -1,0 +1,35 @@
+name: bug_bounty_hunt_coordination
+title: Bug Bounty Hunt Coordination
+description: Coordinate one or more bug bounty hunts with a per hunt operating card, a locked browser route, observable methods, simple first plans and unmixed status reports.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:a8854c33-9508-4317-b1e1-8fff91ad3a56
+  - message:27fd1aab-3a68-4163-ae8c-d1d821d2e326
+  - message:981e42f0-58a4-498c-9b08-83be4c04689a
+  - message:d5492825-d904-49d6-b822-d6c977a71f16
+  - message:88920806-384f-409c-b25d-1747440a8fd4
+  - message:f954ea26-bd6b-4342-9b9a-6ed4b6d2f003
+  - message:de7064eb-7991-40ae-b918-ab631d654a7e
+  - message:36f5bfff-ac67-4e23-bd8d-65452b5cc75d
+  - message:3fbe2a65-2cb6-4289-b050-548b7cdfaf83
+  - message:assistant-msg-a7948f7d-6b6a-a409-cc95-43d9bd623255
+  - message:0ae2250f-c8c3-4ef2-9d3c-8847bd47d4c9
+  - message:1bdea80e-f3f9-456b-9c32-a492ad0cad0a
+  - message:assistant-msg-a82cb652-8642-28c6-117a-c9467f5a5f5b
+  - message:85a698bb-d292-42e8-aa99-c6f93d3a0727
+  - message:assistant-msg-01a29840-7d9f-7cf4-b1be-292f7d335564
+  - message:c90d781b-5d9e-42e8-ba70-bcef0e757730
+  - message:59613eb0-53ce-4f2d-9ccb-fe37a250e65e
+  - message:assistant-msg-01a2a1c6-6b34-7467-b500-3385578f6a49
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In bug bounty hunt work within 30 days, each hunt has its own chat and operating card with program, scope, identity, test accounts, browser route, phase, blocker owner and submission gate, status reports name the program with stable numbering and separate running from waiting, no task opens in the user's own browser after a cloud only choice and no stale login card is left for the user to fill, no cloud task promises network log or script bundle detail the route cannot observe, hunt plans lead with the simple version and what the user personally must do with the passive only slice offered separately, reports name the skills actually used, and the user makes no correction asking which hunt is running, why their browser is being used, where to fill a form, whether the skills were used, or that the plan sounds too complicated. A window with no bug bounty hunt work is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 21 Dec 2026 three free submission hunts were run in parallel from one chat after the user picked one program and then added the other two. Mapping results, platform registration and two test account setups interleaved in that chat, the numbering of the hunts changed between status reports, and the user asked how many bounties were running, which one was running now and what number two was, then split the hunts into three chats themselves. The browser route slipped three times in the same day. Mapping continued in the user's own browser until the user redirected it to the cloud browser, the user's browser was then offered again as a mapping route after a cloud only choice and drew a why my browser correction, and a later task announced as cloud opened in the user's own browser and had to be closed and redone, leaving a stale login card to warn the user away from. Two delegated mapping methods also promised observables the cloud route cannot provide, first request level API detail from a browser with no network log and then public script bundle extraction from a browser with no script list or view source, while account setup panels left the user asking where to type, why a panel was blank and why the accounts had to be created at all. The mechanism is starting parallel hunts without a per hunt operating card, a locked and verified browser route, or a check that the chosen method is observable through that route. Skill search found no bug bounty hunt skill, only make.fun bounty entries and generic web application testing, and connector search found no Bugcrowd or Intigriti doc. On 23 Dec 2026 a consultant hunt plan was presented as a full six step list first and the user reacted that it sounded complicated, after which the simple passive only version had to be offered, and the user later asked whether the newly installed skills had actually been used, showing reports did not name the playbook behind the gate checks. The added mechanism is presenting completeness before the simple version and reporting results without naming the method that produced them.
+  review_after: 2027-01-23T03:04:00+07:00
+  reviewed_at: 2026-12-24T03:04:00+07:00

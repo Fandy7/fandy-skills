@@ -1,0 +1,24 @@
+name: accurate_product_photo_edit
+title: Accurate Product Photo Edit
+description: Edit a photo to show a named product with its verified current design, using a checked reference and keeping requested colors or styling distinct from real colorways.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:cb1edf00-63bb-8bb0-8597-c86fcc33d0b2
+  - message:assistant-msg-01a29dff-1804-7748-a492-97e54dd57b03
+  - message:9646cd2c-5e4d-8c93-be69-802eda2e8086
+  - message:d7e66d37-5d99-8f64-8c78-643134ee8019
+  - message:a600782d-7336-83a9-994e-4f3a5c55970c
+  - message:assistant-msg-01a29e00-4f34-75d9-87bc-5a770f3b9ef4
+  - message:15f74963-f2cd-807b-97c7-94286750920e
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In photo edits naming a specific product model within 30 days, the model release, distinguishing design features and colorways are verified from a current primary source and a checked reference photo before the first generation, the delivered image is compared against those features, a requested color or styling the maker does not sell is kept and labelled as customization rather than silently substituted or claimed as real, and the user makes no correction that the product is already released, is a different design or needs redoing properly. A window with no named product photo edit is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 22 Dec 2026 the user asked for a photo edit holding a named current phone model in white. The first delivery generated a generic design and asserted the phone had not been released yet. The user corrected that it had already been released and asked for the edit to be redone properly, naming the exact model again. The redo then substituted a catalog color for the requested white and stated the real camera design and colorway list in the delivery, with no verification shown in the record. The mechanism is treating a named generation as settled by training memory, generating from the model name alone without a checked reference, and letting catalog facts override the requested look instead of separating verified product facts from user chosen customization. Skill search found no named product photo edit skill, only seller product shots which excludes selfies and people unless they hold an item to sell, shopping, and image search which finds reference photos but does not govern the edit or its claims.
+  review_after: 2027-01-22T03:07:00+07:00
+  reviewed_at: 2026-12-23T03:07:00+07:00

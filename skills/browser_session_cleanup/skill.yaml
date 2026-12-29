@@ -1,0 +1,22 @@
+name: browser_session_cleanup
+title: Browser Session Cleanup
+description: Close finished browser tabs and report cleanup truthfully by verifying which browser owns each tab before claiming it is closed, at the end of any live browser task.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:7a0e1198-cdf7-4203-be51-e856f3375337
+  - message:assistant-msg-01a26621-37b2-7505-bc66-ea42deb8943a
+  - message:8ae7334e-6628-4a82-9d79-59e00b74c6d3
+  - message:assistant-msg-01a26621-ae0c-7ccd-a9fe-d4a16434e4db
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In live browser work within 30 days, every cleanup report distinguishes cloud browser tabs from tabs in the user's own browser, no tab is claimed closed without verification in the browser that held it, tabs that cannot be closed from here are named with the reason and the manual step, and the user makes no correction that a tab reported closed is still active. A window with no live browser cleanup is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: Tab cleanup is a standing rule the user set on 28 Nov 2026 and reminded again on 30 Nov and 11 Dec. On 11 Dec the user asked to close the tabs when done (message:7a0e1198-cdf7-4203-be51-e856f3375337), the assistant claimed the Yesterday and The Crypt tabs were closed (message:assistant-msg-01a26621-37b2-7505-bc66-ea42deb8943a), the user corrected that they were still active (message:8ae7334e-6628-4a82-9d79-59e00b74c6d3), and the assistant then admitted only the cloud windows had closed while the laptop Chrome extension was offline so the user's own tabs could not be closed from here (message:assistant-msg-01a26621-ae0c-7ccd-a9fe-d4a16434e4db). The mechanism is conflating the cloud browser with the user's device browser and claiming closure without verifying in the owning browser. Memory already holds the close-when-done rule, so this skill adds only the missing mechanism of ownership tracking, extension reachability, per-browser verification and honest reporting. Skill search found no existing browser cleanup skill and connector search found no browser connector doc to amend. The other evidence was checked and left alone. The three managed skills are inside or past their measurement windows with no failing proxy, the Polyester bot completed and restarted cleanly in this window, and the remaining cron and tool failures are generic worker and exec failures with no repeatable mechanism a skill could fix.
+  review_after: 2027-01-11T07:56:12.793028+00:00
+  reviewed_at: 2026-12-12T07:56:12.793028+00:00
+  run_id: sirun_c6a09db6f6d74130ad002e9917f67839

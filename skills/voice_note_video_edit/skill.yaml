@@ -1,0 +1,27 @@
+name: voice_note_video_edit
+title: Edit a Voice Note Video
+description: Edit a screen-recorded voice note video to a marked crop with animated word-timed subtitles, a raised voice level and an audible backsound, preserving approved settings across revisions.
+category: Media
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:2abda55f-e853-82ec-b96d-7a5d778d6972
+  - message:47f94faa-d726-8cb6-a0a5-08b79ac39144
+  - message:e271fa9d-62a5-899f-9777-51c5b6a791aa
+  - message:aa792df7-bde6-84d8-a514-72f026c36900
+  - message:9369eab1-78f0-8221-9a26-dd2a760ff16f
+  - message:d489ed3b-7d49-8d9b-9bb3-e729fdc6aabe
+  - message:49b88a9d-a675-8f6c-af49-ae56b7fefb3f
+  - message:1fde838a-dfbf-8510-8050-bf5883024dc0
+  - message:a6c96682-cc09-8b1b-bfb2-1281f548a501
+  - message:f84442fc-2d6e-85ff-a9cd-52ef6b350e25
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In voice note or chat screenshot video edits within 30 days, the crop follows the user marks exactly with no marker remnant on any edge in the delivered file, transcript corrections and approved subtitle position and animation survive every later revision and source swap, the voice is clear without clipping, the backsound starts at the named offset at an audible level with its stable or ducking behaviour stated, and the user makes no correction that marker lines remain, a corrected word reverted, the music cannot be heard, or its level rises and falls unwanted. A window with no such video edit is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 28 Dec 2026 one voice note video went through many revisions in about an hour. The user marked the crop in green and then in red on successive sources, corrected a misheard word in the subtitles, asked for the subtitles in the middle with animation, then pointed out marker remnants still visible in a delivered version. The first backsound mix sat about 19 dB under the voice with ducking and the user said it could not be heard, asked for louder twice across two tracks, then noticed the level rising and falling and chose a stable level instead, after which the edit was approved warmly. The mechanism is rendering each revision from the latest instruction alone, with no ledger carrying approved crop, wording, subtitle placement and mix choices, no edge inspection for marker remnants before delivery, and a music bed mixed to a textbook level without checking audibility or disclosing ducking. Skill search found no video edit skill covering marked crops, animated subtitles and backsound mixing, only transcribe_recordings for transcription, spoken_audio for voice notes Muse sends, and remotion caption skills for programmatic video, so this adds the missing method.
+  review_after: 2027-01-29T03:01:00+07:00
+  reviewed_at: 2026-12-29T03:01:00+07:00

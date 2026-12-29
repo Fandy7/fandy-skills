@@ -1,0 +1,24 @@
+name: external_model_consultation
+title: External Model Consultation
+description: Consult or compare external AI models through the connected gateways with the routing preferences the user set, sequential calls on flaky paths, and verified presentation of their answers.
+category: Work and knowledge
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:6371e676-5153-420e-9cd9-b159cc1a29a4
+  - message:4af2d489-5452-405a-8fa5-e1247cb19407
+  - message:efca155f-3f81-476d-958e-62bc2f0fad65
+  - message:assistant-msg-01a2a143-1153-7acd-97b3-2cc59ad81e2b
+  - message:assistant-msg-01a2a143-61ba-7b8f-a286-fb10f7cecb31
+  - message:15c2a8fb-9dae-4cc4-81eb-d466dc79eba4
+  - message:49242f71-c35d-4385-8171-4adf20c82eb8
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In external model consultations within 30 days, a DeepSeek or deep request runs through 100milionseek and an unnamed request gets a fitting model picked and named, FreeModel calls run sequentially with bounded attempts and a pause after reset runs rather than parallel or stacked retries, transport failure is reported apart from model quality and key validity, paid per call models run only after cost agreement, and the user makes no correction about which gateway was used or why calls keep failing. A window with no external model consultation is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: On 23 Dec 2026 the user set the routing in their own words, unnamed model means Muse picks the fitting one, DeepSeek means the 100milionseek route, and deep is the shorthand for it. The same day a comparison across the FreeModel gateway ran calls that reset repeatedly, two models failed after ten attempts and over three minutes each, the user asked why they kept failing, and the explanation only then separated gateway transport from model quality. Sequential reruns after a pause succeeded. The user also had to ask whether each model could make images and what the API key was for, showing the text only and paid image boundaries were not stated up front. Skill search found only second_opinion, which covers external CLI code reviews, and the two gateway connector docs, which cover operating each service but not routing between them, comparison fairness or presentation. The mechanism is treating same named models on different gateways as interchangeable and treating a flaky gateway like a reliable parallel API.
+  review_after: 2027-01-23T03:04:00+07:00
+  reviewed_at: 2026-12-24T03:04:00+07:00

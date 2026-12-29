@@ -1,0 +1,23 @@
+name: nft_project_screening
+title: NFT Project Screening
+description: Screen an NFT project for mint readiness by checking its contract, mint terms, official presence and affordability before recommending it.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - message:assistant-msg-1e6bbb56-969a-4897-8831-2434abf413ca
+  - message:ebc13c8b-271c-8d7b-b280-80af6ee84147
+  - message:assistant-msg-de19c238-f97f-45b7-953f-ffd87e17a1e1e
+  - message:ba0635ca-1c4e-8204-be52-89e7afd73d5f
+  - message:assistant-msg-dc3721f7-ae76-8cb2-56a6-c2a0d1c99314
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In NFT screening work within the window, every candidate presented as ready to mint passes all stated filters with a verified contract and an official social link traced to the project source, and no unverified candidate is presented as ready. A window with no NFT screening task is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: The conversation evidence shows candidates surfaced before filters and verification were applied. A paid public stage was presented as a starting pick before the user corrected the request to free mint only, a free replacement was presented without a verified contract or official social account, and a later re-check correctly withheld another list candidate after its contract and social account could not be found. No existing skill covers NFT screening, confirmed by skill search. This skill moves the filter and verification checks before any candidate is presented as ready, and keeps unverified leads out of the ready list. The deterministic repeated handoff suppression candidates and the four sparse tool failures were not turned into proposals because they name a policy trigger question and tool calls without a repeatable mechanism, not a reusable method this loop can publish.
+  review_after: 2026-12-03T07:54:05.124832+00:00
+  reviewed_at: 2026-11-03T07:54:05.124832+00:00
+  run_id: sirun_eeb104206e99468984ce99b924d083c6

@@ -1,0 +1,22 @@
+name: make_fun_bounty_entries
+title: Make.fun Bounty Entries
+description: Enter a make.fun bounty as the user's account by building a checked entry from its kit, showing it for review before submit, and handling replacements and submission limits.
+category: Work and knowledge
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  evidence_handles:
+  - 01a21b6e
+  - 01a21b70-d85a-71c3-8660-372a4838fe6a
+  - message:assistant-msg-66564c9a
+  - message:assistant-msg-74da193f
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In make.fun program-entry work within the window, every entry writes output to the absolute path RULES.txt requires and none is rejected in grading for a relative output path or a read-only repo write. A window with no such program entry is inconclusive, not a success.
+    window_days: 30
+  needs_review: false
+  rationale: V1 entry 01a21b6e passed all transcript checks and was rejected in Round 1 grading because its program wrote to a relative output folder inside the repo while the rules require the absolute path /output/entry.txt and the grading sandbox mounts the repo read only, so it exited with code 1. V2 01a21b70-d85a-71c3-8660-372a4838fe6a changed only the path and passed authorship 21 of 21. The current skill tells the agent to read RULES.txt but has no absolute output path rule and no read-only test, so the same failure can recur on the next program-type bounty. This adds only that rule.
+  review_after: 2026-12-27T07:59:58.905014+00:00
+  reviewed_at: 2026-11-27T07:59:58.905014+00:00
+  run_id: sirun_1e38eff7f96348ab803e8d3541fcf66e
